@@ -1,0 +1,170 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+
+/* navbar */
+.navigatsiya {
+    width: 100%;
+    background-color: #11172b;
+    height: 79px;
+    position: fixed;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 13px 27px -5px, rgba(0, 0, 0, 0.3) 0px 8px 16px -8px;
+}
+
+.menu {
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+    height: 100%;
+    list-style: none;
+    padding: 0;
+}
+
+.menu-item a {
+    text-decoration: none;
+    color: white;
+    padding: 0 20px;        
+    font-size: 15px;
+    font-weight: bold;
+    display: block;          
+    transition: color 0.3s;
+}
+
+.menu-item a:hover {
+    text-decoration: underline;         
+    text-decoration-color: red;
+    text-decoration-thickness: 3px;    
+    text-underline-offset: 8px;
+}
+
+.belgilangan {
+    text-decoration: underline;         
+    text-decoration-color: red;
+    text-decoration-thickness: 3px;    
+    text-underline-offset: 8px;
+}
+
+.menu-img img {
+    margin-left: 40px;
+    margin-right: 40px;
+    max-height: 55px;       
+    display: block;
+}
+
+
+/* boshlanish */
+
+
+
+.boshlanish {
+    background: url('../image/birinchi.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh; /* Ekran bo'yi to'liq bo'lishi uchun */
+    display: flex;
+    flex-direction: column; 
+    justify-content: center;
+    align-items: center;    
+    text-align: center;    
+    box-sizing: border-box;
+    padding: 20px;
+}
+
+
+.knk {
+    background-color: white;
+    border-radius: 25px;
+    padding: 6px 18px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.knk p {
+    margin: 0;
+    font-size: 13px;
+    font-weight: bold;
+    color: #222;
+    letter-spacing: 0.5px;
+}
+
+
+.sarlav {
+    max-width: 1000px; 
+    color: white;
+    font-size: 45px;
+    font-weight: bold;
+    line-height: 1.3;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3); 
+}
+
+
+.kichik-sarlav {
+    color: white;
+    font-size: 18px;
+    font-weight: normal;
+    margin-bottom: 35px;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+
+.tugmalar {
+    display: flex;
+    gap: 15px; 
+}
+
+.btn-qizil {
+    background-color: #e62135; 
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 13px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    border-radius: 2px;
+    display: flex;
+    align-items: center;
+    gap: 8px; 
+}
+ 
+
+/* about */
+
+.about {
+    display: flex;
+}
+
+chapga {
+    width: 50%;
+    text-align: right;
+    display: inline-block;
+}
+
+.onga {
+    width: 50%;
+    text-align: left;
+    background-color: #11172b;
+    color: white;
+    display: inline-block;
+}
+
+.bobtn{
+    background-color: #e62135; 
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 13px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    border-radius: 2px;
+    display: flex;
+    align-items: center;
+    gap: 8px; 
+}
