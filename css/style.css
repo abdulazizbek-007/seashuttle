@@ -1,7 +1,7 @@
 * {
     margin: 0;
     padding: 0;
-    box-sizing: border-box; 
+    box-sizing: border-box;
 }
 
 /* navbar */
@@ -15,8 +15,8 @@
 
 .menu {
     display: flex;
-    justify-content: center; 
-    align-items: center;     
+    justify-content: center;
+    align-items: center;
     height: 100%;
     list-style: none;
     padding: 0;
@@ -25,31 +25,31 @@
 .menu-item a {
     text-decoration: none;
     color: white;
-    padding: 0 20px;        
+    padding: 0 20px;
     font-size: 15px;
     font-weight: bold;
-    display: block;          
+    display: block;
     transition: color 0.3s;
 }
 
 .menu-item a:hover {
-    text-decoration: underline;         
+    text-decoration: underline;
     text-decoration-color: red;
-    text-decoration-thickness: 3px;    
+    text-decoration-thickness: 3px;
     text-underline-offset: 8px;
 }
 
 .belgilangan {
-    text-decoration: underline;         
+    text-decoration: underline;
     text-decoration-color: red;
-    text-decoration-thickness: 3px;    
+    text-decoration-thickness: 3px;
     text-underline-offset: 8px;
 }
 
 .menu-img img {
     margin-left: 40px;
     margin-right: 40px;
-    max-height: 55px;       
+    max-height: 55px;
     display: block;
 }
 
@@ -59,16 +59,17 @@
 
 
 .boshlanish {
-    background: url('../image/birinchi.jpg');
+    background: linear-gradient(rgba(17, 23, 43, 0.4), rgba(17, 23, 43, 0.4)), url('../image/birinchi.jpg');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    height: 100vh; /* Ekran bo'yi to'liq bo'lishi uchun */
+    height: 100vh;
+    /* Ekran bo'yi to'liq bo'lishi uchun */
     display: flex;
-    flex-direction: column; 
+    flex-direction: column;
     justify-content: center;
-    align-items: center;    
-    text-align: center;    
+    align-items: center;
+    text-align: center;
     box-sizing: border-box;
     padding: 20px;
 }
@@ -79,7 +80,7 @@
     border-radius: 25px;
     padding: 6px 18px;
     margin-bottom: 25px;
-    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
 }
 
 .knk p {
@@ -92,13 +93,13 @@
 
 
 .sarlav {
-    max-width: 1000px; 
+    max-width: 1000px;
     color: white;
     font-size: 45px;
     font-weight: bold;
     line-height: 1.3;
     margin-bottom: 20px;
-    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3); 
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
 }
 
 
@@ -113,11 +114,11 @@
 
 .tugmalar {
     display: flex;
-    gap: 15px; 
+    gap: 15px;
 }
 
 .btn-qizil {
-    background-color: #e62135; 
+    background-color: #e62135;
     color: white;
     border: none;
     padding: 12px 25px;
@@ -129,20 +130,15 @@
     border-radius: 2px;
     display: flex;
     align-items: center;
-    gap: 8px; 
+    gap: 8px;
 }
- 
+
 
 /* about */
 
 .about {
     display: flex;
-}
-
-chapga {
-    width: 50%;
-    text-align: right;
-    display: inline-block;
+    height: 700px;
 }
 
 .onga {
@@ -153,11 +149,20 @@ chapga {
     display: inline-block;
 }
 
-.bobtn{
-    background-color: #e62135; 
+chapga {
+    width: 50%;
+    height: 500px;
+    text-align: right;
+    display: inline-block;
+}
+
+
+
+.bobtn {
+    background-color: #e62135;
     color: white;
     border: none;
-    padding: 12px 25px;
+    padding: 15px 30px;
     font-size: 13px;
     font-weight: bold;
     text-transform: uppercase;
@@ -166,5 +171,503 @@ chapga {
     border-radius: 2px;
     display: flex;
     align-items: center;
-    gap: 8px; 
+    gap: 8px;
+    margin-top: 30px;
+}
+
+.ichi {
+    padding: 100px;
+}
+
+.ichi h1 {
+    color: #e62135;
+    text-decoration: underline;
+    text-decoration-color: red;
+    text-decoration-thickness: 5px;
+    text-underline-offset: 30px;
+}
+
+
+.feature-card {
+    margin-bottom: 30px;
+}
+
+.feature-img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.feature-title {
+    font-weight: 800;
+    color: #0b132b;
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+
+.feature-text {
+    color: #4a5568;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+
+
+/* OUR SHUTTLE */
+
+.ourshuttle {
+    height: 700px;
+    background-color: #11172b;
+}
+
+.ourshuttle h1 {
+    color: red;
+    text-decoration: underline;
+    text-decoration-color: red;
+    text-decoration-thickness: 5px;
+    text-underline-offset: 30px;
+    text-align: center;
+    padding-top: 35px;
+}
+
+.ourshuttle img {
+    margin-left: 550px;
+    padding-top: 60px;
+    border-radius: 10px;
+}
+
+
+
+
+/* Yacht Cruise */
+
+
+.yaxta-bolimi {
+    width: 100%;
+    padding: 60px 0;
+    text-align: center;
+    font-family: sans-serif;
+}
+
+.konteyner {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.yaxta-sarlavha {
+    font-size: 28px;
+    font-weight: bold;
+    color: #11172b;
+    letter-spacing: 1px;
+    margin-bottom: 6px;
+    text-decoration: underline;
+    text-decoration-color: red;
+    text-decoration-thickness: 5px;
+    text-underline-offset: 10px;
+    text-align: center;
+}
+
+
+
+.galereya-asosi {
+    display: flex;
+    margin-top: 20px;
+}
+
+
+.rasm {
+    width: 100%;
+    object-fit: cover;
+    border-radius: 6px;
+    display: block;
+}
+
+
+.ustun-katta {
+    width: 50%;
+    padding-right: 7.5px; 
+}
+
+.m-katta {
+    height: 455px; 
+}
+
+
+.ustun-kichik {
+    width: 25%;
+    padding-left: 7.5px;
+    padding-right: 7.5px;
+}
+
+
+.ustun-kichik:last-child {
+    padding-right: 0;
+}
+
+.m-kichik {
+    height: 220px;
+}
+
+
+.ustun-kichik .rasm{
+    margin-bottom: 15px;
+}
+
+
+
+
+.egallash-bolimi {
+    width: 100%;
+    padding: 40px 0;
+    background-color: #f8f9fa;
+    font-family: Arial, sans-serif;
+}
+
+.konteyner {
+    width: 1200px; /* Faqat kompyuter uchun aniq o'lcham */
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.bron-asosi {
+    display: flex;
+}
+
+/* Chap tomon */
+.ustun-asosiy {
+    width: 65%;
+    padding-right: 40px;
+}
+
+.tur-sarlavha {
+    font-size: 26px;
+    color: #11172b;
+    margin-bottom: 15px;
+    font-weight: bolder;
+    
+    
+}
+
+.tur-metrikalar {
+    margin-bottom: 25px;
+    color: #555;
+    font-size: 14px;
+}
+.tur-metrikalar span {
+    margin-right: 15px;
+}
+
+/* Tab tugmalari */
+.tab-menyusi {
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+}
+
+.tab-element {
+    margin-right: 25px;
+    font-weight: bold;
+    color: #0066cc;
+    cursor: pointer;
+    font-size: 14px;
+    padding-bottom: 10px;
+    display: inline-block;
+}
+
+.tab-element.faol {
+    color: #0066cc;
+    border-bottom: 2px solid #0066cc;
+}
+
+/* Tab matnlari */
+.tarkib-blok {
+    display: none; /* Standart bo'yicha matnlarni yashiramiz */
+    font-size: 15px;
+    color: #444;
+    line-height: 1.6;
+}
+
+.tarkib-blok.faol {
+    display: block; /* Faqat faol matn ko'rinadi */
+}
+
+/* O'ng tomon (Karta) */
+.ustun-yon-panel {
+    width: 35%;
+}
+
+.bron-karta {
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 25px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.karta-sarlavha {
+    font-size: 18px;
+    color: #11172b;
+    margin-bottom: 15px;
+    font-weight: bolder;
+    text-decoration: underline;
+    text-decoration-color: #0066cc;
+    text-decoration-thickness: 5px;
+    text-underline-offset: 5px;
+}
+
+.mehmon-tanlagich {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 15px;
+}
+
+.yosh-cheb {
+    font-size: 12px;
+    color: #888;
+    margin-top: 3px;
+}
+
+.hisoblagich {
+    display: flex;
+    align-items: center;
+}
+
+.sanoq-btn {
+    width: 35px;
+    height: 35px;
+    border: 1px solid #0066cc;
+    background: none;
+    color: #0066cc;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.sanoq-son {
+    margin: 0 20px;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.bilet-quti {
+    background-color: #f1f5f9;
+    border: 1px dashed #cbd5e1;
+    border-radius: 6px;
+    padding: 15px;
+    margin-top: 25px;
+}
+.bilet-quti h5 { margin: 0 0 5px 0;
+     color: #333; 
+}
+.bilet-quti p { margin: 0; color: 
+    #666; font-size: 14px; 
+}
+
+.savatga-btn {
+    width: 100%;
+    background-color: gray;
+    color: white;
+    border: none;
+    padding: 14px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 6px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+
+
+/* Aloqa */
+
+/* Aloqa bo'limi uchun umumiy qora-to'q ko'k fon */
+.aloqa-bolimi {
+    width: 100%;
+    background-color: #11172b; /* Rasmdagi to'q fon rangi */
+    padding: 60px 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Sarlavha stillari */
+.aloqa-sarlavha-qutisi {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.aloqa-sarlavha {
+    font-size: 28px;
+    font-weight: bold;
+    color: #ffffff;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+}
+
+.qizil-chiziq {
+    width: 100px;
+    height: 3px;
+    background-color: #e62135;
+    margin: 0 auto;
+}
+
+/* Elementlarni ustma-ust joylashtirish imkonini beruvchi asosiy konteyner */
+.aloqa-konteyner {
+    position: relative; /* Ichidagi qizil qutini absolyut qilish uchun majburiy */
+    width: 1140px; /* Faqat kompyuter ekrani uchun aniq o'lcham */
+    height: 550px; /* Umumiy balandlik */
+    margin: 0 auto;
+}
+
+/* Orqa fondagi to'liq iFrame xarita */
+.orqa-xarita {
+    width: 100%;
+    height: 100%;
+    border: none;
+    display: block;
+}
+
+/* Xarita ustidan chiquvchi qizil panel */
+.qizil-forma-qutisi {
+    position: absolute;
+    margin-top: 300px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    
+    width: 750px; /* Qizil qutining eni */
+    background-color: #e62135; /* Rasmdagi yorqin qizil rang */
+    border-radius: 15px; /* Burchaklarni silliqlash */
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* Formaning yuqori qismidagi matnlar taqsimoti */
+.forma-tepa-qismi {
+    display: flex;
+    justify-content: space-between;
+    color: #ffffff;
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 30px;
+}
+
+.chap-matn, .ong-matn {
+    width: 45%;
+}
+.forma-tepa-qismi p {
+    margin: 3px 0;
+}
+
+/* Input qatlamlari */
+.forma-qatlam {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+
+.kiritish-maydoni, .matn-maydoni {
+    background-color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    padding: 12px 15px;
+    font-size: 14px;
+    outline: none;
+    box-sizing: border-box; 
+}
+
+.matn-maydoni {
+    height: 100px;
+    resize: none; 
+}
+
+
+.eni-yarim {
+    width: 48%; 
+}
+
+.eni-toliq {
+    width: 100%;
+}
+
+
+.tugma-qutisi {
+    text-align: center;
+    margin-top: 25px;
+}
+
+.jonatish-tugmasi {
+    background: none;
+    border: none;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    letter-spacing: 1px;
+    padding: 5px 20px;
+}
+
+.jonatish-tugmasi:hover {
+    text-decoration: underline; 
+}
+
+
+
+/* Footer */
+
+.ohiri {
+        background-color: #11172b;
+}
+
+.ohiri img {
+    margin-top: 300px;
+    margin-left: 450px;
+}
+
+.menu2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    padding: 0;
+    margin-top: 50px;
+}
+
+
+.menu-item2 a {
+    text-decoration: none;
+    color: white;
+    padding: 0 20px;
+    font-size: 12px;
+    font-weight: bold;
+    display: block;
+    transition: color 0.3s;
+}
+
+.ohiri form {
+    margin-top: 20px;
+}
+
+.ohiri form input {
+    margin-left: 750px;
+    height: 50px;
+    border: none;
+   border-radius: 5px;
+   width: 300px;
+}
+
+.ohiri form button {
+   background-color: red;
+   color: white;
+   height: 50px;
+   width: 100px;
+   border: none;
+   border-radius: 5px;
 }
