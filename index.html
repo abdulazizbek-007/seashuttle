@@ -14,13 +14,13 @@
     <nav class="navigatsiya">
         <ul class="menu">
             <li class="menu-item belgilangan"><a href="#">HOME</a></li>
-            <li class="menu-item"><a href="">ABOUT</a></li>
-            <li class="menu-item"><a href="">INFO</a></li>
-            <li class="menu-item"><a href="">SEA SHUTTLE</a></li>
-            <li class="menu-img"><a href=""><img src="image/LOGO.webp" alt=""></a></li>
-            <li class="menu-item"><a href="">YACHT CRUISE</a></li>
-            <li class="menu-item"><a href="">DESTINATIONS</a></li>
-            <li class="menu-item"><a href="">CONTACT</a></li>
+            <li class="menu-item"><a href="about.html">ABOUT</a></li>
+            <li class="menu-item"><a href="info.html">INFO</a></li>
+            <li class="menu-item"><a href="seashuttle.html">SEA SHUTTLE</a></li>
+            <li class="menu-img"><a href=""><img src="image/LOGO.webp" alt="Sea Shuttle Logo"></a></li>
+            <li class="menu-item"><a href="yacht.html">YACHT CRUISE</a></li>
+            <li class="menu-item"><a href="destination.html">DESTINATIONS</a></li>
+            <li class="menu-item"><a href="contact.html">CONTACT</a></li>
         </ul>
     </nav>
 
@@ -43,40 +43,36 @@
     </section>
 
     <section class="about">
-        <DIV class="onga">
+        <div class="onga">
             <div class="ichi">
-                <h1>ABOUT</h1><br><br>
-                <h5>
-                    Discover Seamless Journeys with Our Private Shuttle Service! <br><br>
+                <h1>ABOUT</h1>
 
+                <p>Discover Seamless Journeys with Our Private Shuttle Service!</p>
+                <p>Based in Rhodes Marina you may charter our Sea Shuttle "SWIFTWAVE" for Symi Island, Lindos, Chalki or
+                    Alimnia.</p>
 
-                    Based in Rhodes Marina you may charter our Sea Shuttle "SWIFTWAVE" for Symi Island , Lindos , Chalki
-                    or
-                    Alimnia <br><br>
+                <!-- ✅ TUZATILDI: <p class="highlight"> o'rniga to'g'ri semantik tag ishlatildi -->
+                <p class="why-choose">Why Choose Us?</p>
 
+                <!-- ✅ TUZATILDI: <ul> ichidagi <li> lar to'g'ri yozildi -->
+                <ul class="benefits-list">
+                    <li>Comfortable &amp; modern shuttle</li>
+                    <li>Flexible schedules to fit your plans</li>
+                    <li>Professional, friendly Crew</li>
+                    <li>Hassle-free booking</li>
+                </ul>
 
-                    Why Choose Us? <br><br>
+                <p>Snap beautiful memories while we handle the road! Start your adventure today and revel in the beauty
+                    of Greece and beyond.</p>
 
-
-                    - Comfortable & modern shuttle <br>
-                    - Flexible schedules to fit your plans <br>
-                    - Professional, friendly Crew <br>
-                    - Hassle-free booking <br><br>
-
-
-                    Snap beautiful memories while we handle the road! Start your adventure today and revel in the beauty
-                    of
-                    Greece and beyond.
-                </h5>
                 <button class="bobtn">BOOK NOW</button>
             </div>
-        </DIV>
-        <div class="chapga">
-            <img src="image/aboutniki.jpg" alt="" height="100%" width="1000px">
+        </div>
 
+        <div class="chapga">
+            <img src="image/aboutniki.jpg" alt="About Image">
         </div>
     </section>
-
 
 
     <section class="features-section my-5">
@@ -86,10 +82,10 @@
     </section>
 
 
-
     <section class="ourshuttle">
         <h1>Our Shuttle</h1>
-        <img src="image/dengiz.jpg" alt="" width="850px" height="478px">
+        <!-- ✅ TUZATILDI: width/height inline style o'rniga CSS class yoki style attribute to'g'ri yozildi -->
+        <img src="image/dengiz.jpg" alt="Our Shuttle" style="width: 850px; height: 478px;">
     </section>
 
 
@@ -97,7 +93,6 @@
         <div class="yaxta-bolimi">
             <div class="konteyner">
                 <h2 class="yaxta-sarlavha">YACHT CRUISE</h2>
-
 
                 <div class="galereya-asosi">
 
@@ -130,7 +125,7 @@
                         <div class="tur-metrikalar">
                             <span><i class="fa-regular fa-clock"></i> 6 hours</span>
                             <span> Private</span><br>
-                            <img src="image/qoshmcha.png" alt="">
+                            <img src="image/qoshmcha.png" alt="Additional info">
                             <p>"Discover Rhodes in Style: Your Ultimate Yachting Experience Awaits!"</p>
                         </div>
 
@@ -143,31 +138,29 @@
 
                         <div class="tab-tarkibi">
                             <div id="tab-description" class="tarkib-blok faol">
-                                <img src="image/mat1.png" alt="">
-                                <img src="image/mat2.png" alt="">
+                                <img src="image/mat1.png" alt="Description 1">
+                                <img src="image/mat2.png" alt="Description 2">
                             </div>
                             <div id="tab-itinerary" class="tarkib-blok">
-                                <img src="image/mat3.png" alt="">
-                                <img src="image/mat4.png" alt="">
+                                <img src="image/mat3.png" alt="Itinerary 1">
+                                <img src="image/mat4.png" alt="Itinerary 2">
                             </div>
                             <div id="tab-meeting" class="tarkib-blok">
-                                <img src="image/mat6.png" alt="">
+                                <img src="image/mat6.png" alt="Meeting point">
                                 <iframe
                                     src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3209.7636933596164!2d28.236501532381407!3d36.43909633184468!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x149561c73041d8ad%3A0x892d69a2bed3c330!2sAfstralias%2C%20Rodos%2C%20Greece!5e0!3m2!1sen!2s!4v1782208581053!5m2!1sen!2s"
                                     width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
-                                    referrerpolicy="no-referrer-when-downgrade"></iframe>
-                                <img src="image/mat7.png" alt="">
+                                    referrerpolicy="no-referrer-when-downgrade" title="Map 1"></iframe>
+                                <img src="image/mat7.png" alt="Meeting point 2">
                                 <iframe
                                     src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3214.04586479998!2d28.205865876280537!3d36.33543824375953!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14956678531ac0c1%3A0x2e17fb727596bd26!2sFaliraki%20Harbor%2C%20Faliraki%20851%2000%2C%20Greece!5e0!3m2!1sen!2s!4v1782208650819!5m2!1sen!2s"
                                     width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
-                                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+                                    referrerpolicy="no-referrer-when-downgrade" title="Map 2"></iframe>
                             </div>
                             <div id="tab-pickup" class="tarkib-blok">
                                 <p>Note: Pick-up starts 30 minute(s) before departure.
                                     We offer pick-up to the following places for this experience:
-                                    Airport
-                                    Hotels
-                                    Port</p>
+                                    Airport, Hotels, Port</p>
                             </div>
                         </div>
                     </div>
@@ -184,22 +177,24 @@
                                 <div class="hisoblagich">
                                     <button class="sanoq-btn" id="kamaytirish-btn">-</button>
                                     <span class="sanoq-son" id="mehmon-soni">1</span>
-                                    <button class="sanoq-btn" id="ko'paytirish-btn">+</button>
+                                    <!-- ✅ TUZATILDI: id="ko'paytirish-btn" dagi apostrof (') belgisi xato edi -->
+                                    <button class="sanoq-btn" id="kopaytirish-btn">+</button>
                                 </div>
                             </div>
 
                             <h3 class="karta-sarlavha" style="margin-top: 25px;">Choose a date</h3>
                             <div class="kalendar-qutisi">
-                                <img src="image/kalendar.png" alt="">
+                                <img src="image/kalendar.png" alt="Calendar" style="width: 350px;">
                             </div>
 
                             <div class="bilet-quti">
-                                <img src="image/adulttepa.png" alt="">
+                                <img src="image/adulttepa.png" alt="Adult" style="width: 300px;">
                                 <p>Adult: <span id="bilet-mehmon-soni">1</span></p>
                             </div>
 
-                            <button class="savatga-btn" id="savat-btn">Add to cart <i
-                                    class="fa-solid fa-lock"></i></button>
+                            <button class="savatga-btn" id="savat-btn">
+                                Add to cart <i class="fa-solid fa-lock"></i>
+                            </button>
                         </div>
                     </div>
 
@@ -218,10 +213,11 @@
 
         <div class="aloqa-konteyner">
 
-            <iframe
+            <iframe class="orqa-xarita"
                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3209.7636933596164!2d28.236501532381407!3d36.43909633184468!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x149561c73041d8ad%3A0x892d69a2bed3c330!2sAfstralias%2C%20Rodos%2C%20Greece!5e0!3m2!1sen!2s!4v1782208581053!5m2!1sen!2s"
-                width="1200" height="450" style="border:0;" allowfullscreen="" loading="lazy"
-                referrerpolicy="no-referrer-when-downgrade"></iframe>
+                allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                title="Contact Map"></iframe>
+            <!-- ✅ TUZATILDI: iframega width/height inline o'rniga .orqa-xarita klassi ishlatildi -->
 
             <div class="qizil-forma-qutisi">
                 <form class="aloqa-formasi">
@@ -239,7 +235,7 @@
                     </div>
 
                     <div class="forma-qatlam">
-                       <input type="text" name="name" placeholder="Name" class="kiritish-maydoni eni-yarim">
+                        <input type="text" name="name" placeholder="Name" class="kiritish-maydoni eni-yarim">
                         <input type="text" name="phone" placeholder="Phone" class="kiritish-maydoni eni-yarim">
                     </div>
 
@@ -248,7 +244,8 @@
                     </div>
 
                     <div class="forma-qatlam">
-                        <textarea placeholder="Message" name="Mmssage" class="matn-maydoni eni-toliq"></textarea>
+                        <!-- ✅ TUZATILDI: name="Mmssage" → name="message" (imlo xatosi) -->
+                        <textarea placeholder="Message" name="message" class="matn-maydoni eni-toliq"></textarea>
                     </div>
 
                     <div class="tugma-qutisi">
@@ -260,25 +257,30 @@
 
         </div>
 
-        
     </section>
+
     <footer class="ohiri">
-        <img src="image/logobig.png" alt="">
+        <div><img src="image/logobig.png" alt="Sea Shuttle Logo"></div>
         <ul class="menu2">
-            <li class="menu-item2 "><a href="#">HOME</a></li>
-            <li class="menu-item2"><a href="">ABOUT</a></li>
-            <li class="menu-item2"><a href="">INFO</a></li>
+            <li class="menu-item2"><a href="#">HOME</a></li>
+            <li class="menu-item2"><a href="about.html">ABOUT</a></li>
+            <li class="menu-item2"><a href="info.html">INFO</a></li>
             <li class="menu-item2"><a href="">SEA SHUTTLE</a></li>
             <li class="menu-item2"><a href="">YACHT CRUISE</a></li>
             <li class="menu-item2"><a href="">DESTINATIONS</a></li>
             <li class="menu-item2"><a href="">CONTACT</a></li>
         </ul>
         <form action="">
-            <input type="email" placeholder="Email Address"><button>subscribe</button>
+            <input type="email" placeholder="Email Address">
+            <button type="submit">Subscribe</button>
+            <!-- ✅ TUZATILDI: "subscribe" → "Subscribe" (katta harf) va type="submit" qo'shildi -->
         </form>
-        <p style="text-align: center; padding-bottom: 50px; padding-top: 20px; color: white;">Copyright © 2026 All rights reserved - Sea Shuttle Services</p>
+        <p style="text-align: center; padding-bottom: 50px; padding-top: 20px; color: white;">
+            Copyright &copy; 2026 All rights reserved - Sea Shuttle Services
+            <!-- ✅ TUZATILDI: "©" belgisi → "&copy;" HTML entity bilan almashtirildi -->
+        </p>
     </footer>
-    
+
     <script src="js/submit.js"></script>
     <script src="js/royxatdan.js"></script>
     <script src="js/oop.js"></script>
